@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*service-account*.json
+project-*.json
+__pycache__/
+.venv/
+*.sqlite3
